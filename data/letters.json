@@ -796,6 +796,19 @@
  ],
  "hayden": [
   {
+   "url": "https://content.haydencapital.com/Hayden-Capital-Quarterly-Letter-2026-Q3.pdf",
+   "period": {
+    "year": 2026,
+    "part": "Q3",
+    "label": "Q3 2026",
+    "sort": 202609
+   },
+   "title": null,
+   "first_seen": "2026-12-01",
+   "source": "auto",
+   "backfill": false
+  },
+  {
    "url": "https://content.haydencapital.com/Hayden-Capital-Quarterly-Letter-2026-Q2.pdf",
    "period": {
     "year": 2026,
@@ -6686,6 +6699,19 @@
   }
  ],
  "horos": [
+  {
+   "url": "https://horosam.com/en/letter-to-our-co-investors-3q26/",
+   "period": {
+    "year": 2026,
+    "part": "Q3",
+    "label": "Q3 2026",
+    "sort": 202609
+   },
+   "title": null,
+   "first_seen": "2026-12-01",
+   "source": "auto",
+   "backfill": false
+  },
   {
    "url": "https://horosam.com/en/letter-to-our-co-investors-2q26/",
    "period": {
