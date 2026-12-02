@@ -2887,6 +2887,19 @@
  ],
  "maran": [
   {
+   "url": "https://marancapital.com/s/Maran-Partners-Fund-LP-2026-3Q-Letter.pdf",
+   "period": {
+    "year": 2026,
+    "part": "Q3",
+    "label": "Q3 2026",
+    "sort": 202609
+   },
+   "title": null,
+   "first_seen": "2026-12-02",
+   "source": "auto",
+   "backfill": false
+  },
+  {
    "url": "https://marancapital.com/s/Maran-Partners-Fund-LP-2026-2Q-Letter.pdf",
    "period": {
     "year": 2026,
